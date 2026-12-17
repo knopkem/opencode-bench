@@ -9,6 +9,14 @@ and other useful metrics.
 [View the community leaderboard](https://knopkem.github.io/opencode-bench/) ·
 [Submit a result](https://github.com/knopkem/opencode-bench/issues/new?template=benchmark-result.yml)
 
+## Related benchmarks
+
+The OpenCode Bench suite has three difficulty tiers:
+
+- **[opencode-bench](https://github.com/knopkem/opencode-bench)** (this repo) — **lite**: build a browser app from a starter project.
+- **[opencode-bench-plusplus](https://github.com/knopkem/opencode-bench-plusplus)** — **medium**: make a Go object store durable and protocol-correct.
+- **[opencode-bench-htj2k](https://github.com/knopkem/opencode-bench-htj2k)** — **hard**: optimise a pure-Rust HTJ2K codec for lossless encode/decode throughput.
+
 ## Quick start
 
 ### 1. Install the prerequisites
